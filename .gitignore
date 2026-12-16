@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.dev.vars*
+.wrangler/
+.DS_Store
+Gemini_Generated_Image_*.jpeg
+*.sqlite3*
+.bot-state/
+__pycache__/
+*.pyc

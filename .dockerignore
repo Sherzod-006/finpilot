@@ -1,0 +1,5 @@
+*
+!finance_bot/
+!finance_bot/**
+!Dockerfile
+**/__pycache__/
